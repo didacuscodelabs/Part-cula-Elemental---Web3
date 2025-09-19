@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partícula Elemental | Portal Sonoro Hacia lo Esencial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <meta name="description" content="Experiencias sonoras minimalistas que despiertan conexión espiritual y expansión de conciencia. Música como vibración primordial.">
+  <meta property="og:title" content="Partícula Elemental | Portal Sonoro">
+  <meta property="og:description" content="Un puente sonoro entre lo terrenal y lo cósmico">
+  <meta property="og:type" content="website">
+  <meta name="keywords" content="música minimalista, experiencias sonoras, conciencia, meditación, arte sagrado">
+  <link rel="canonical" href="https://particula-elemental.com">
+  <style>
+    :root {
+      --negro-profundo: #0A0A0A;
+      --negro-espacial: #060608;
+      --blanco: #F8F8F8;
+      --blanco-puro: #FFFFFF;
+      --dorado-suave: #AA8E39;
+      --dorado-brillante: #D4B84A;
+      --dorado-etéreo: #E8CC5F;
+      --gris-suave: #B8B8B8;
+      --gris-medio: #777;
+      --violeta-sutil: #4A3A5C;
+      --azul-cosmic: #1A1A2E;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--negro-profundo) 0%, var(--negro-espacial) 50%, var(--azul-cosmic) 100%);
+      color: var(--blanco);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      overflow-x: hidden;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      text-shadow: 0 0 1px rgba(248, 248, 248, 0.2);
+    }
+
+    /* Partículas de fondo animadas */
+    .cosmic-particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .particle {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: var(--dorado-suave);
+      border-radius: 50%;
+      opacity: 0.3;
+      animation: floatParticle 20s infinite linear;
+    }
+
+    @keyframes floatParticle {
+      0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+      }
+      10% {
+        opacity: 0.3;
+      }
+      90% {
+        opacity: 0.3;
+      }
+      100% {
+        transform: translateY(-100vh) translateX(100px);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Preloader futurista */
+    .preloader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: var(--negro-profundo);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      transition: opacity 1s ease-out, visibility 1s ease-out;
+    }
+
+    .preloader.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loading-symbol {
+      font-size: 4rem;
+      color: var(--dorado-brillante);
+      animation: pulseGlow 2s ease-in-out infinite;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% {
+        opacity: 0.5;
+        transform: scale(1);
+        text-shadow: 0 0 20px var(--dorado-suave);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.1);
+        text-shadow: 0 0 40px var(--dorado-brillante), 0 0 80px var(--dorado-etéreo);
+      }
+    }
+
+    /* Header con geometría sagrada evolucionada */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+      background: radial-gradient(circle at center, rgba(170, 142, 57, 0.05), transparent);
+    }
+
+    .sacred-geometry {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 400px;
+      height: 400px;
+      opacity: 0.15;
+      z-index: 1;
+    }
+
+    .geometry-layer {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border: 1px solid var(--dorado-suave);
+      border-radius: 50%;
+      animation: rotateGeometry 30s linear infinite;
+    }
+
+    .geometry-layer:nth-child(1) {
+      width: 100px;
+      height: 100px;
+      animation-direction: normal;
+    }
+
+    .geometry-layer:nth-child(2) {
+      width: 200px;
+      height: 200px;
+      animation-direction: reverse;
+      animation-duration: 45s;
+    }
+
+    .geometry-layer:nth-child(3) {
+      width: 300px;
+      height: 300px;
+      animation-duration: 60s;
+    }
+
+    .geometry-layer:nth-child(4) {
+      width: 400px;
+      height: 400px;
+      animation-direction: reverse;
+      animation-duration: 90s;
+      opacity: 0.5;
+    }
+
+    @keyframes rotateGeometry {
+      from { transform: translate(-50%, -50%) rotate(0deg); }
+      to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    .logo {
+      position: relative;
+      z-index: 3;
+      margin-bottom: 3rem;
+    }
+
+    .particle-symbol {
+      font-size: 5rem;
+      color: var(--dorado-brillante);
+      margin-bottom: 1.5rem;
+      font-weight: 200;
+      letter-spacing: 0.3em;
+      text-shadow: 0 0 40px var(--dorado-suave), 0 0 80px rgba(170, 142, 57, 0.3);
+      animation: breathe 6s ease-in-out infinite;
+    }
+
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); opacity: 0.9; }
+      50% { transform: scale(1.05); opacity: 1; }
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 4rem;
+      font-weight: 300;
+      letter-spacing: 0.1em;
+      margin-bottom: 1.5rem;
+      color: var(--blanco-puro);
+      text-shadow: 0 0 30px rgba(170, 142, 57, 0.4);
+      animation: titleGlow 8s ease-in-out infinite;
+    }
+
+    @keyframes titleGlow {
+      0%, 100% { text-shadow: 0 0 30px rgba(170, 142, 57, 0.4); }
+      50% { text-shadow: 0 0 50px rgba(212, 184, 74, 0.6); }
+    }
+
+    .tagline {
+      font-size: 1.3rem;
+      color: var(--gris-suave);
+      font-style: italic;
+      font-weight: 200;
+      max-width: 700px;
+      margin-bottom: 4rem;
+      line-height: 2;
+      text-shadow: 0 0 10px rgba(248, 248, 248, 0.1);
+    }
+
+    .experience-invitation {
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 2rem;
+      border: 1px solid var(--dorado-suave);
+      background: rgba(170, 142, 57, 0.05);
+      color: var(--dorado-brillante);
+      text-decoration: none;
+      font-size: 1rem;
+      letter-spacing: 0.1em;
+      transition: all 0.4s ease;
+      backdrop-filter: blur(10px);
+      border-radius: 30px;
+      text-shadow: 0 0 10px var(--dorado-suave);
+    }
+
+    .experience-invitation:hover {
+      background: rgba(170, 142, 57, 0.15);
+      box-shadow: 0 0 30px rgba(170, 142, 57, 0.3);
+      transform: translateY(-2px);
+      border-color: var(--dorado-brillante);
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 3rem;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--dorado-suave);
+      font-size: 0.9rem;
+      font-weight: 200;
+      letter-spacing: 0.2em;
+      animation: pulseVertical 3s ease-in-out infinite;
+    }
+
+    @keyframes pulseVertical {
+      0%, 100% { opacity: 0.6; transform: translateX(-50%) translateY(0); }
+      50% { opacity: 1; transform: translateX(-50%) translateY(-5px); }
+    }
+
+    /* Navegación futurista */
+    nav {
+      position: fixed;
+      top: 2rem;
+      right: 2rem;
+      z-index: 1000;
+      background: rgba(10, 10, 10, 0.8);
+      padding: 1rem;
+      border-radius: 15px;
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(170, 142, 57, 0.2);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      color: var(--gris-suave);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 300;
+      transition: all 0.3s ease;
+      position: relative;
+      padding: 0.5rem 0;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--dorado-brillante);
+      text-shadow: 0 0 10px rgba(170, 142, 57, 0.5);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 1px;
+      bottom: 0;
+      left: 0;
+      background: linear-gradient(90deg, var(--dorado-suave), var(--dorado-brillante));
+      transition: width 0.4s ease;
+    }
+
+    .nav-links a:hover::after, .nav-links a.active::after {
+      width: 100%;
+    }
+
+    /* Secciones con diseño futurista */
+    section {
+      padding: 8rem 0;
+      position: relative;
+      border-bottom: 1px solid rgba(170, 142, 57, 0.1);
+    }
+
+    section:last-child {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      font-weight: 400;
+      text-align: center;
+      margin-bottom: 4rem;
+      color: var(--dorado-brillante);
+      text-shadow: 0 0 20px rgba(170, 142, 57, 0.4);
+      position: relative;
+      letter-spacing: 0.05em;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--dorado-suave), var(--dorado-brillante), var(--dorado-suave), transparent);
+      animation: shimmer 3s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.6; transform: translateX(-50%) scaleX(1); }
+      50% { opacity: 1; transform: translateX(-50%) scaleX(1.2); }
+    }
+
+    /* Filosofía con cards glass-morphism */
+    .philosophy-intro {
+      max-width: 900px;
+      margin: 0 auto 5rem auto;
+      text-align: center;
+      padding: 3rem;
+      background: rgba(170, 142, 57, 0.03);
+      backdrop-filter: blur(20px);
+      border-radius: 20px;
+      border: 1px solid rgba(170, 142, 57, 0.1);
+    }
+
+    .philosophy-intro .mantra {
+      font-size: 1.4rem;
+      color: var(--dorado-etéreo);
+      font-style: italic;
+      font-weight: 200;
+      margin-bottom: 2rem;
+      text-shadow: 0 0 15px rgba(170, 142, 57, 0.3);
+    }
+
+    .philosophy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3rem;
+      margin-top: 4rem;
+    }
+
+    .philosophy-item {
+      text-align: center;
+      padding: 3rem 2rem;
+      background: rgba(248, 248, 248, 0.02);
+      backdrop-filter: blur(15px);
+      border: 1px solid rgba(170, 142, 57, 0.2);
+      border-radius: 20px;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .philosophy-item::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(from 0deg, transparent, rgba(170, 142, 57, 0.1), transparent);
+      animation: rotate 20s linear infinite;
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .philosophy-item:hover::before {
+      opacity: 1;
+    }
+
+    .philosophy-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 40px rgba(170, 142, 57, 0.2);
+      background: rgba(170, 142, 57, 0.05);
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .philosophy-item h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      color: var(--dorado-brillante);
+      margin-bottom: 1.5rem;
+      text-shadow: 0 0 15px rgba(170, 142, 57, 0.3);
+      position: relative;
+      z-index: 2;
+    }
+
+    .philosophy-item p {
+      position: relative;
+      z-index: 2;
+      line-height: 1.8;
+    }
+
+    /* Marco teórico con diseño hexagonal futurista */
+    .theory-pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 3rem;
+      margin-top: 4rem;
+    }
+
+    .theory-pillar {
+      padding: 3rem;
+      background: linear-gradient(135deg, rgba(170, 142, 57, 0.05), rgba(74, 58, 92, 0.05));
+      border-left: 3px solid var(--dorado-suave);
+      border-radius: 15px;
+      position: relative;
+      transition: all 0.4s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .theory-pillar:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(170, 142, 57, 0.15);
+      border-left-color: var(--dorado-brillante);
+    }
+
+    .theory-pillar::before {
+      content: attr(data-symbol);
+      position: absolute;
+      top: 2rem;
+      right: 2rem;
+      font-size: 2rem;
+      color: var(--dorado-suave);
+      opacity: 0.4;
+      transition: all 0.4s ease;
+    }
+
+    .theory-pillar:hover::before {
+      opacity: 0.8;
+      color: var(--dorado-brillante);
+      text-shadow: 0 0 20px var(--dorado-suave);
+    }
+
+    .theory-pillar h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      color: var(--dorado-brillante);
+      margin-bottom: 1.5rem;
+      text-shadow: 0 0 10px rgba(170, 142, 57, 0.3);
+    }
+
+    /* Obras con player integrado */
+    .works-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 3rem;
+      margin-top: 4rem;
+    }
+
+    .work-item {
+      padding: 3rem;
+      background: linear-gradient(135deg, rgba(170, 142, 57, 0.03), rgba(26, 26, 46, 0.03));
+      border: 1px solid rgba(170, 142, 57, 0.2);
+      border-radius: 20px;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .work-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 25px 50px rgba(170, 142, 57, 0.2);
+      background: linear-gradient(135deg, rgba(170, 142, 57, 0.08), rgba(26, 26, 46, 0.08));
+    }
+
+    .work-item h4 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      color: var(--dorado-brillante);
+      margin-bottom: 1rem;
+      text-shadow: 0 0 10px rgba(170, 142, 57, 0.3);
+    }
+
+    .work-duration {
+      font-size: 0.85rem;
+      color: var(--dorado-suave);
+      opacity: 0.8;
+      margin-bottom: 1.5rem;
+    }
+
+    .audio-player {
+      width: 100%;
+      height: 40px;
+      background: rgba(170, 142, 57, 0.1);
+      border-radius: 20px;
+      margin: 1.5rem 0;
+      position: relative;
+      cursor: pointer;
+      overflow: hidden;
+    }
+
+    .audio-progress {
+      height: 100%;
+      background: linear-gradient(90deg, var(--dorado-suave), var(--dorado-brillante));
+      border-radius: 20px;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    .play-button {
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 20px;
+      height: 20px;
+      background: var(--dorado-brillante);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: var(--negro-profundo);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .play-button:hover {
+      transform: translateY(-50%) scale(1.1);
+      box-shadow: 0 0 15px var(--dorado-suave);
+    }
+
+    /* Simbología arquetípica distribuida estratégicamente */
+    .mystic-symbol {
+      position: absolute;
+      font-size: 1.8rem;
+      color: var(--dorado-suave);
+      opacity: 0.1;
+      z-index: 1;
+      animation: floatMystic 15s ease-in-out infinite;
+      transition: opacity 0.3s ease;
+    }
+
+    .mystic-symbol:hover {
+      opacity: 0.3;
+    }
+
+    @keyframes floatMystic {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      25% { transform: translateY(-15px) rotate(5deg); }
+      50% { transform: translateY(0px) rotate(0deg); }
+      75% { transform: translateY(10px) rotate(-5deg); }
+    }
+
+    .symbol-1 { top: 15%; left: 8%; animation-delay: 0s; }
+    .symbol-2 { top: 70%; right: 12%; animation-delay: -5s; }
+    .symbol-3 { top: 35%; left: 90%; animation-delay: -10s; }
+    .symbol-4 { top: 85%; left: 20%; animation-delay: -3s; }
+    .symbol-5 { top: 50%; right: 25%; animation-delay: -8s; }
+    .symbol-6 { top: 25%; right: 40%; animation-delay: -12s; }
+
+    /* Divisores místicos evolucionados */
+    .section-divider {
+      text-align: center;
+      margin: 5rem 0;
+      font-size: 1.5rem;
+      color: var(--dorado-suave);
+      opacity: 0.7;
+      letter-spacing: 2rem;
+      position: relative;
+    }
+
+    .section-divider::before, .section-divider::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      width: 100px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--dorado-suave), transparent);
+    }
+
+    .section-divider::before {
+      right: 100%;
+      margin-right: 2rem;
+    }
+
+    .section-divider::after {
+      left: 100%;
+      margin-left: 2rem;
+    }
+
+    /* Footer futurista */
+    footer {
+      padding: 6rem 0;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(170, 142, 57, 0.03), rgba(26, 26, 46, 0.05));
+      backdrop-filter: blur(20px);
+      position: relative;
+    }
+
+    .footer-mantra {
+      max-width: 600px;
+      margin: 0 auto 3rem auto;
+      padding: 2rem;
+      background: rgba(170, 142, 57, 0.05);
+      border-radius: 15px;
+      border: 1px solid rgba(170, 142, 57, 0.2);
+    }
+
+    .footer-mantra p {
+      font-size: 1.2rem;
+      color: var(--dorado-suave);
+      font-style: italic;
+      margin-bottom: 0.5rem;
+      line-height: 1.8;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      color: var(--dorado-brillante);
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 300;
+      border: 1px solid var(--dorado-suave);
+      padding: 1rem 2rem;
+      transition: all 0.4s ease;
+      text-shadow: 0 0 5px rgba(170, 142, 57, 0.3);
+      backdrop-filter: blur(10px);
+      border-radius: 30px;
+      background: rgba(170, 142, 57, 0.05);
+      letter-spacing: 0.1em;
+    }
+
+    .social-links a:hover {
+      background: var(--dorado-suave);
+      color: var(--negro-profundo);
+      box-shadow: 0 0 25px rgba(170, 142, 57, 0.4);
+      text-shadow: none;
+      transform: translateY(-3px);
+    }
+
+    .newsletter-signup {
+      max-width: 400px;
+      margin: 3rem auto;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .newsletter-input {
+      flex: 1;
+      padding: 1rem;
+      background: rgba(248, 248, 248, 0.05);
+      border: 1px solid rgba(170, 142, 57, 0.3);
+      border-radius: 25px;
+      color: var(--blanco);
+      font-size: 0.9rem;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    .newsletter-input:focus {
+      border-color: var(--dorado-brillante);
+      box-shadow: 0 0 15px rgba(170, 142, 57, 0.2);
+    }
+
+    .newsletter-btn {
+      padding: 1rem 2rem;
+      background: var(--dorado-suave);
+      color: var(--negro-profundo);
+      border: none;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .newsletter-btn:hover {
+      background: var(--dorado-brillante);
+      box-shadow: 0 0 20px rgba(170, 142, 57, 0.4);
+    }
+
+    .copyright {
+      font-size: 0.85rem;
+      color: var(--gris-medio);
+      opacity: 0.8;
+      margin-top: 3rem;
+      letter-spacing: 0.1em;
+    }
+
+    /* Efectos de entrada mejorados */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-40px);
+      animation: fadeInLeft 1.2s ease forwards;
+    }
+
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(40px);
+      animation: fadeInRight 1.2s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInLeft {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeInRight {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    /* Responsive design mejorado */
+    @media (max-width: 1024px) {
+      .container {
+        padding: 0 1.5rem;
+      }
+
+      .section-title {
+        font-size: 2.5rem;
+      }
+
+      .philosophy-grid, .theory-pillars, .works-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 3rem;
+      }
+
+      .particle-symbol {
+        font-size: 4rem;
+      }
+
+      .tagline {
+        font-size: 1.1rem;
+      }
+
+      nav {
+        display: none;
+      }
+
+      .philosophy-grid, .theory-pillars, .works-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .social-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+      }
+
+      .newsletter-signup {
+        flex-direction: column;
+      }
+
+      section {
+        padding: 4rem 0;
+      }
+    }
+
+    /* Efectos especiales para interacciones */
+    @keyframes quantum-pulse {
+      0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.8; }
+      50% { transform: scale(1.05) rotate(180deg); opacity: 1; }
+    }
+
+    .quantum-element:hover {
+      animation: quantum-pulse 2s ease-in-out infinite;
+    }
+
+    /* Modo oscuro avanzado */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --negro-profundo: #000000;
+        --blanco: #F0F0F0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loading-symbol">◉</div>
+  </div>
+
+  <!-- Partículas cósmicas de fondo -->
+  <div class="cosmic-particles" id="cosmicParticles"></div>
+
+  <nav>
+    <div class="nav-links">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#filosofia" class="nav-link">Filosofía</a>
+      <a href="#teoria" class="nav-link">Teoría</a>
+      <a href="#universo" class="nav-link">Universo</a>
+      <a href="#experiencia" class="nav-link">Experiencia</a>
+    </div>
+  </nav>
+
+  <header id="inicio">
+    <div class="sacred-geometry">
+      <div class="geometry-layer"></div>
+      <div class="geometry-layer"></div>
+      <div class="geometry-layer"></div>
+      <div class="geometry-layer"></div>
+    </div>
+    
+    <div class="logo fade-in">
+      <div class="particle-symbol quantum-element">◉</div>
+      <h1>Partícula Elemental</h1>
+      <p class="tagline">Portal sonoro hacia lo esencial, donde cada vibración es un puente entre dimensiones y cada silencio revela la infinitud del ser</p>
+      <a href="#experiencia" class="experience-invitation">
+        <span>↗</span>
+        Iniciar Experiencia Sonora
+      </a>
+    </div>
+    
+    <div class="scroll-indicator">
+      ∞ vibra · trasciende · evoluciona ∞
+    </div>
+  </header>
+
+  <section id="filosofia">
+    <!-- Símbolos arquetípicos distribuidos -->
+    <div class="mystic-symbol symbol-1">⟡</div>
+    <div class="mystic-symbol symbol-2">◈</div>
+    <div class="mystic-symbol symbol-3">⊛</div>
+    
+    <div class="container">
+      <h2 class="section-title">Filosofía Cuántica del Sonido</h2>
+      
+      <div class="philosophy-intro fade-in">
+        <p class="mantra">"En el principio era la Vibración, y la Vibración era con la Conciencia"</p>
+        <p>Partícula Elemental emerge desde la comprensión profunda de que la realidad es fundamentalmente vibracional. Cada frecuencia es una puerta dimensional, cada resonancia un acto de creación consciente. Somos arqueólogos del sonido primordial, cartógrafos de territorios sónicos inexplorados.</p>
+      </div>
+      
+      <div class="philosophy-grid">
+        <div class="philosophy-item fade-in-left">
+          <h3>Visión Trascendente</h3>
+          <p>Convertirnos en el puente sonoro más avanzado entre lo terrenal y lo cósmico, utilizando tecnologías emergentes y sabiduría ancestral para crear experiencias de transformación consciencial que redefinan los límites de la percepción humana.</p>
+        </div>
+        
+        <div class="philosophy-item fade-in-right">
+          <h3>Misión Evolutiva</h3>
+          <p>Diseñar ecosistemas sonoros multidimensionales que catalizan la evolución consciencial, integrando inteligencia artificial, bioacústica avanzada y principios de física cuántica para crear portales de experiencia que expanden los horizontes del ser.</p>
+        </div>
+      </div>
+
+      <div class="section-divider">◦ ◈ ◦</div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-item fade-in quantum-element">
+          <h3>Minimalismo Cuántico</h3>
+          <p>La máxima información consciencial contenida en la mínima expresión formal. Cada elemento sonoro es calculado para generar el máximo impacto transformacional, eliminando todo ruido innecesario de la experiencia trascendente.</p>
+        </div>
+        
+        <div class="philosophy-item fade-in quantum-element">
+          <h3>Espiritualidad Tecnológica</h3>
+          <p>Síntesis evolutionary entre misticismo ancestral y tecnologías emergentes. Utilizamos algoritmos de conciencia, biofeedback cuántico y modelado neural para crear experiencias espirituales personalizadas y evolutivamente relevantes.</p>
+        </div>
+        
+        <div class="philosophy-item fade-in quantum-element">
+          <h3>Energía Consciente 4.0</h3>
+          <p>Dominio maestro de frecuencias, timbres y campos morfogenéticos sonoros como catalizadores de estados ampliados de conciencia. Cada composición es un mapa neural para la expansión del potencial humano.</p>
+        </div>
+        
+        <div class="philosophy-item fade-in quantum-element">
+          <h3>Presencia Rituálica Digital</h3>
+          <p>Creación de espacios sagrados virtuales y físicos donde la escucha se convierte en práctica iniciática. Desarrollamos protocolos de inmersión total que transforman la audición en experiencia místico-tecnológica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teoria">
+    <div class="mystic-symbol symbol-4">△</div>
+    <div class="mystic-symbol symbol-5">⬢</div>
+    <div class="mystic-symbol symbol-6">◊</div>
+    
+    <div class="container">
+      <h2 class="section-title">Marco Teórico Transdisciplinar</h2>
+      
+      <div class="philosophy-intro fade-in">
+        <p>Nuestro enfoque integra descubrimientos de vanguardia en neurociencia, física cuántica, biología molecular, inteligencia artificial y tradiciones contemplativas milenarias, creando un paradigma completamente nuevo para la experiencia sonora consciente.</p>
+      </div>
+      
+      <div class="theory-pillars">
+        <div class="theory-pillar fade-in-left" data-symbol="🧬">
+          <h4>Neuroacústica Evolutiva</h4>
+          <p>Cada composición está diseñada usando mapeo neural avanzado y biofeedback en tiempo real. Las frecuencias son calculadas para optimizar la neuroplasticidad, activar redes neuronales específicas y catalizar estados de conciencia expandida medibles cientificamente.</p>
+        </div>
+        
+        <div class="theory-pillar fade-in-right" data-symbol="⚛️">
+          <h4>Física Cuántica Sonora</h4>
+          <p>Aplicamos principios de entrelazamiento cuántico, coherencia de campo y resonancia morfogenética para crear experiencias sonoras que trascienden las limitaciones del espacio-tiempo lineal, generando sincronicidades y conexiones no-locales.</p>
+        </div>
+        
+        <div class="theory-pillar fade-in-left" data-symbol="🤖">
+          <h4>IA Consciencial</h4>
+          <p>Utilizamos algoritmos de machine learning entrenados en patrones de ondas cerebrales de estados meditativos profundos, combinados con análisis de respuesta emocional en tiempo real para crear composiciones que se adaptan dinámicamente al oyente.</p>
+        </div>
+        
+        <div class="theory-pillar fade-in-right" data-symbol="🔮">
+          <h4>Arqueoacústica Digital</h4>
+          <p>Recuperamos y digitalizamos frecuencias sagradas de civilizaciones ancestrales, utilizando tecnología de síntesis cuántica para recrear los efectos conscienciales de templos, pirámides y espacios ceremoniales perdidos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="universo">
+    <div class="container">
+      <h2 class="section-title">Universo Sonoro Multidimensional</h2>
+      
+      <div class="section-divider">✧ ◦ ∞ ◦ ✧</div>
+      
+      <div class="works-grid">
+        <div class="work-item fade-in">
+          <h4>Frecuencia Pura | Activación</h4>
+          <div class="work-duration">18:33 • Estado Alfa-Theta</div>
+          <div class="audio-player" onclick="togglePlay(this)">
+            <div class="audio-progress"></div>
+            <div class="play-button">▶</div>
+          </div>
+          <p>Inmersión binaural en 432Hz y armónicos sagrados, diseñada con IA para activar glándula pineal y sincronizar hemisferios cerebrales. Incluye frecuencias subliminal de ADN activado y campos morfogenéticos de sanación.</p>
+        </div>
+        
+        <div class="work-item fade-in">
+          <h4>Partícula de Luz | Expansión</h4>
+          <div class="work-duration">24:47 • Estado Gamma</div>
+          <div class="audio-player" onclick="togglePlay(this)">
+            <div class="audio-progress"></div>
+            <div class="play-button">▶</div>
+          </div>
+          <p>Piano cuántico procesado con algoritmos de conciencia expandida, resonancias cristalinas multidimensionales y campos de luz coherente. Tecnología de síntesis neural para activar potenciales latentes de la conciencia.</p>
+        </div>
+        
+        <div class="work-item fade-in">
+          <h4>Vacío Radiante | Trascendencia</h4>
+          <div class="work-duration">33:33 • Estado Delta-Épsilon</div>
+          <div class="audio-player" onclick="togglePlay(this)">
+            <div class="audio-progress"></div>
+            <div class="play-button">▶</div>
+          </div>
+          <p>Exploración radical del silencio cuántico y espacios interdimensionales. Utiliza tecnología de campos de punto cero y microtonalidades imposibles para crear experiencias de muerte del ego y renacimiento consciencial.</p>
+        </div>
+      </div>
+
+      <div class="section-divider">◦ ◦ ◦</div>
+
+      <div class="fade-in" style="text-align: center; margin-top: 4rem;">
+        <h3 style="font-family: 'Cormorant Garamond', serif; color: var(--dorado-brillante); margin-bottom: 2rem; font-size: 1.8rem;">Formatos de Experiencia Avanzados</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem;">
+          <div style="padding: 2rem; background: rgba(170, 142, 57, 0.05); border-radius: 15px;">
+            <h4 style="color: var(--dorado-suave); margin-bottom: 1rem;">Live Sets Holográficos</h4>
+            <p style="font-size: 0.9rem;">Performances en realidad aumentada con visuales sincronizados por IA</p>
+          </div>
+          <div style="padding: 2rem; background: rgba(170, 142, 57, 0.05); border-radius: 15px;">
+            <h4 style="color: var(--dorado-suave); margin-bottom: 1rem;">Instalaciones Inmersivas 8D</h4>
+            <p style="font-size: 0.9rem;">Espacios sonoros esféricos con biofeedback neuronal en tiempo real</p>
+          </div>
+          <div style="padding: 2rem; background: rgba(170, 142, 57, 0.05); border-radius: 15px;">
+            <h4 style="color: var(--dorado-suave); margin-bottom: 1rem;">Terapia Sonora Cuántica</h4>
+            <p style="font-size: 0.9rem;">Sesiones personalizadas usando análisis genético y mapeo neural</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="experiencia">
+    <div class="container">
+      <div class="footer-mantra fade-in">
+        <p>"Partícula Elemental no es música que se escucha:</p>
+        <p>es una tecnología consciencial que se experimenta."</p>
+        <p style="margin-top: 1rem; font-size: 1rem; opacity: 0.8;">"El futuro del arte es la evolución de la conciencia humana."</p>
+        <div style="margin-top: 2rem; font-size: 2rem; opacity: 0.6;">∞</div>
+      </div>
+      
+      <div class="newsletter-signup fade-in">
+        <input type="email" class="newsletter-input" placeholder="Accede al Portal Consciencial">
+        <button class="newsletter-btn">Evolucionar</button>
+      </div>
+      
+      <div class="social-links fade-in">
+        <a href="#" target="_blank">Bandcamp Quantum</a>
+        <a href="#" target="_blank">SoundCloud Neural</a>
+        <a href="#" target="_blank">Spotify Consciousness</a>
+        <a href="#" target="_blank">YouTube Dimensional</a>
+        <a href="#" target="_blank">Instagram Holographic</a>
+        <a href="#" target="_blank">Press Kit Evolutivo</a>
+      </div>
+      
+      <div style="margin: 3rem 0; font-size: 0.9rem; color: var(--gris-suave); fade-in">
+        <p>Colaboraciones disponibles: Instalaciones museísticas • Retiros conscienciales • Terapia sonora • Investigación neurocientífica</p>
+      </div>
+      
+      <p class="copyright">© 2025 Partícula Elemental • Didacus • Tecnología Consciencial Avanzada</p>
+    </div>
+  </footer>
+
+  <script>
+    // Preloader
+    window.addEventListener('load', function() {
+      setTimeout(() => {
+        document.getElementById('preloader').classList.add('hidden');
+      }, 2000);
+    });
+
+    // Generación de partículas cósmicas
+    function createCosmicParticles() {
+      const container = document.getElementById('cosmicParticles');
+      const particleCount = 50;
+
+      for (let i = 0; i < particleCount; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.animationDuration = (Math.random() * 20 + 15) + 's';
+        particle.style.animationDelay = Math.random() * 20 + 's';
+        particle.style.opacity = Math.random() * 0.5 + 0.1;
+        container.appendChild(particle);
+      }
+    }
+
+    // Audio player simulado
+    function togglePlay(player) {
+      const button = player.querySelector('.play-button');
+      const progress = player.querySelector('.audio-progress');
+      
+      if (button.textContent === '▶') {
+        button.textContent = '⏸';
+        // Simular reproducción
+        let width = 0;
+        const interval = setInterval(() => {
+          width += 0.5;
+          progress.style.width = width + '%';
+          if (width >= 100) {
+            clearInterval(interval);
+            button.textContent = '▶';
+            progress.style.width = '0%';
+          }
+        }, 100);
+        
+        // Efectos visuales durante reproducción
+        player.style.boxShadow = '0 0 20px rgba(170, 142, 57, 0.3)';
+      } else {
+        button.textContent = '▶';
+        progress.style.width = '0%';
+        player.style.boxShadow = 'none';
+      }
+    }
+
+    // Navegación activa
+    const navLinks = document.querySelectorAll('.nav-link');
+    const sections = document.querySelectorAll('section, header');
+
+    function updateActiveNav() {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        if (scrollY >= sectionTop - 200) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${current}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+
+    // Animaciones de entrada avanzadas
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('fade-in');
+        }
+      });
+    }, observerOptions);
+
+    // Scroll suave mejorado
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Newsletter
+    document.querySelector('.newsletter-btn').addEventListener('click', function() {
+      const email = document.querySelector('.newsletter-input').value;
+      if (email) {
+        this.textContent = 'Evolucionando...';
+        setTimeout(() => {
+          this.textContent = 'Bienvenido/a al Portal';
+          this.style.background = 'var(--dorado-brillante)';
+        }, 2000);
+      }
+    });
+
+    // Efectos cuánticos en hover
+    document.querySelectorAll('.quantum-element').forEach(element => {
+      element.addEventListener('mouseenter', function() {
+        this.style.transform = 'scale(1.05) rotate(5deg)';
+        this.style.textShadow = '0 0 30px var(--dorado-brillante)';
+      });
+      
+      element.addEventListener('mouseleave', function() {
+        this.style.transform = 'scale(1) rotate(0deg)';
+        this.style.textShadow = '0 0 40px var(--dorado-suave), 0 0 80px rgba(170, 142, 57, 0.3)';
+      });
+    });
+
+    // Inicialización
+    document.addEventListener('DOMContentLoaded', function() {
+      createCosmicParticles();
+      
+      document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right').forEach(el => {
+        observer.observe(el);
+      });
+
+      window.addEventListener('scroll', updateActiveNav);
+    });
+
+    // Efectos de teclado para navegación
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+  </script>
+</body>
+</html>
